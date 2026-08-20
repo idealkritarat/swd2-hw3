@@ -6,7 +6,7 @@ export default function Banner() {
     <section className={styles.banner}>
       <Image
         src="/images/banner.jpg"
-        alt=""
+        alt="concert crowd"
         fill
         preload
         sizes="100vw"
@@ -16,7 +16,7 @@ export default function Banner() {
       <div className={styles.content}>
         <h1 className={styles.title}>where every event finds its venue</h1>
         <p className={styles.subtitle}>
-          Finding the perfect venue has never been easier. Whether it's a
+          Finding the perfect venue has never been easier. Whether it&apos;s a
           wedding, corporate event, or private party, we connect people to the
           perfect place.
         </p>

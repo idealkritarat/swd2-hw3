@@ -7,7 +7,7 @@ export default function Card() {
       <div className={styles.imageWrapper}>
         <Image
           src="/images/card-venue.jpg"
-          alt=""
+          alt="banquet hall"
           fill
           sizes="(max-width: 600px) 100vw, 320px"
           className={styles.image}
